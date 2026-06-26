@@ -1,3 +1,0 @@
-date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
-23:07:58	1770/1770	---MCZ	403	error ('Forbidden')	text/html	date:Thu,%2025%20Jun%202026%2021:07:58%20GMT	https://stimme-und-zeichen.jimdosite.com/robots.txt		(from )
-23:07:58	4574/4574	---MCZ	403	error ('Forbidden')	text/html	date:Thu,%2025%20Jun%202026%2021:07:58%20GMT	https://stimme-und-zeichen.jimdosite.com/impressum/	C:/Zvonko/web/zeichen/zeichen/stimme-und-zeichen.jimdosite.com/impressum/index.html	(from )
