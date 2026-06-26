@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+stimme-und-zeichen.jimdosite.com	TRUE	/	FALSE	1999999999	__cf_bm	XS8tt8fPSQNJrggQBBNRoEE7JeGmj40YkV_wJCoGdaQ-1782421678.809161-1.0.1.1-4DLjpVvOa6bqol0rFDt3E2wXrzb_3L_EVSPszjO5wb_uE03OOG4BRAKlqlESGEerqeWVnzcgVWAfiDNUm2Rj2Df8X1Zf8BmfAwadAdtjFz036zxVswa7uxMGZuyCJ4yo
+jimdosite.com	TRUE	/	FALSE	1999999999	SameSite	None
+
